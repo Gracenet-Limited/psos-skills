@@ -21,6 +21,7 @@ control plane for AI agents. Licensed [CC BY 4.0](LICENSE).
 | [`skills/psos-handover`](skills/psos-handover/SKILL.md) | Hand work to the next session or person: verified state, decisions, dead ends and one next step |
 | [`skills/psos-codebase-map`](skills/psos-codebase-map/SKILL.md) | Find your way round a repository index first; use the map that exists, or generate a checked `CODEMAP.md` when none does |
 | [`skills/psos-design-slop-check`](skills/psos-design-slop-check/SKILL.md) | Review a generated interface for the tells of generic machine-made design and give the smallest fix for each |
+| [`skills/global-ai-policy-adviser`](skills/global-ai-policy-adviser/SKILL.md) | **New.** Find which AI laws and guidance apply in the EU and 19 countries, what they require, from when, and what is still only proposed (facts as of 21 December 2026; information, not legal advice) |
 | [`scripts/psos-check.mjs`](scripts/psos-check.mjs) | A dependency-free conformance checker for `SKILL.md` files (also runs in CI on every pull request) |
 | [`PAPERS.md`](PAPERS.md) | The ten published papers (PSOS, LMCP and the implementation reports), with DOIs |
 | [`CONDUCT.md`](CONDUCT.md) | The baseline conduct every skill here inherits (PSOS R41) |
